@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhiteStone Properties - Premium Real Estate in Bangalore</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-building"></i> WhiteStone Properties</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#properties" class="nav-link">Properties</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Dream Home in Bangalore</h1>
+            <p>Premium properties in the heart of India's Silicon Valley</p>
+            <div class="hero-search">
+                <div class="search-box">
+                    <input type="text" placeholder="Search by location, property type...">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Properties Sold</p>
+                </div>
+                <div class="stat">
+                    <h3>9+</h3>
+                    <p>Years of Combined Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat">
+                    <h3>110%</h3>
+                    <p>Customer Satisfaction</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-overlay"></div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section id="properties" class="properties">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Properties</h2>
+                <p>Explore our handpicked selection of premium properties in Bangalore</p>
+            </div>
+            
+            <div class="property-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="apartment">Apartments</button>
+                <button class="filter-btn" data-filter="villa">Villas</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+            </div>
+
+            <div class="properties-grid">
+                <div class="property-card" data-category="apartment">
+                    <div class="property-image">
+                        <div class="property-badge">Featured</div>
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Luxury Apartment">
+                    </div>
+                    <div class="property-content">
+                        <h3>Luxury Apartment in Koramangala</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Koramangala, Bangalore</p>
+                        <div class="property-details">
+                            <span><i class="fas fa-bed"></i> 3 BHK</span>
+                            <span><i class="fas fa-bath"></i> 2 Bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,800 sq ft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>₹1.25 Cr</h4>
+                            <p>₹6,944/sq ft</p>
+                        </div>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="property-card" data-category="villa">
+                    <div class="property-image">
+                        <div class="property-badge">New</div>
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Modern Villa">
+                    </div>
+                    <div class="property-content">
+                        <h3>Modern Villa in Whitefield</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Whitefield, Bangalore</p>
+                        <div class="property-details">
+                            <span><i class="fas fa-bed"></i> 4 BHK</span>
+                            <span><i class="fas fa-bath"></i> 3 Bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> 3,200 sq ft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>₹3.5 Cr</h4>
+                            <p>₹10,938/sq ft</p>
+                        </div>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="property-card" data-category="commercial">
+                    <div class="property-image">
+                        <div class="property-badge">Hot Deal</div>
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Commercial Space">
+                    </div>
+                    <div class="property-content">
+                        <h3>Commercial Space in MG Road</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> MG Road, Bangalore</p>
+                        <div class="property-details">
+                            <span><i class="fas fa-building"></i> Office Space</span>
+                            <span><i class="fas fa-parking"></i> Parking</span>
+                            <span><i class="fas fa-ruler-combined"></i> 5,000 sq ft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>₹8.5 Cr</h4>
+                            <p>₹17,000/sq ft</p>
+                        </div>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="property-card" data-category="apartment">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Premium Apartment">
+                    </div>
+                    <div class="property-content">
+                        <h3>Premium Apartment in Indiranagar</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Indiranagar, Bangalore</p>
+                        <div class="property-details">
+                            <span><i class="fas fa-bed"></i> 2 BHK</span>
+                            <span><i class="fas fa-bath"></i> 2 Bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,200 sq ft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>₹1.8 Cr</h4>
+                            <p>₹15,000/sq ft</p>
+                        </div>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="property-card" data-category="villa">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Luxury Villa">
+                    </div>
+                    <div class="property-content">
+                        <h3>Luxury Villa in Sarjapur</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Sarjapur, Bangalore</p>
+                        <div class="property-details">
+                            <span><i class="fas fa-bed"></i> 5 BHK</span>
+                            <span><i class="fas fa-bath"></i> 4 Bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> 4,500 sq ft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>₹5.2 Cr</h4>
+                            <p>₹11,556/sq ft</p>
+                        </div>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="property-card" data-category="commercial">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Retail Space">
+                    </div>
+                    <div class="property-content">
+                        <h3>Retail Space in Jayanagar</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Jayanagar, Bangalore</p>
+                        <div class="property-details">
+                            <span><i class="fas fa-store"></i> Retail</span>
+                            <span><i class="fas fa-parking"></i> Parking</span>
+                            <span><i class="fas fa-ruler-combined"></i> 2,500 sq ft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>₹4.2 Cr</h4>
+                            <p>₹16,800/sq ft</p>
+                        </div>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Whitestone Properties Management Pvt Ltd</h2>
+                    <p>Whitestone Properties Management Pvt Ltd is a Bangalore-based real estate company specializing in property advisory and construction services across Bangalore. We collaborate with leading builders such as Sobha, Prestige, and other reputed mid-scale and small-scale developers, offering clients the best deals in residential and commercial spaces. Alongside property advisory, we also undertake construction and project management, ensuring quality, transparency, and timely delivery. Our goal is to help customers find their dream homes, invest smartly, and build lasting assets in Bangalore’s booming real estate market.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Trusted & Reliable</h4>
+                            <p>9+ years of excellence in real estate</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h4>Prime Locations</h4>
+                            <p>Electronic City, Sarjapur, Gunjur, Whitefield, Old Airport Road</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Personalized Service</h4>
+                            <p>Dedicated support throughout your journey</p>
+                        </div>
+                    </div>
+
+                    <div class="company-info" style="margin-top: 2rem; padding: 1.5rem; border: 1px solid #e9ecef; border-radius: 12px; background: #fafbfd;">
+                        <h3 style="margin-bottom: 1rem; color: #2c3e50;">Company Information</h3>
+                        <ul style="list-style: none; padding: 0; display: grid; grid-template-columns: 1fr; gap: 0.6rem;">
+                            <li><strong>Legal Name:</strong> Whitestone Properties Management Private Limited</li>
+                            <li><strong>Corporate Identification Number (CIN):</strong> U68200KA2024PTC194102</li>
+                            <li><strong>Incorporation Date:</strong> 18 October 2024</li>
+                            <li><strong>Status:</strong> Active</li>
+                            <li><strong>Registered Office:</strong> No 2,143/144 2nd Cross, Gunjur Palya Ex-Service, Gunjur, Bengaluru North, Karnataka – 560087</li>
+                            <li><strong>Directors at incorporation:</strong> Moinul Rahman, Steffy Ranglong</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Bangalore Cityscape">
+                </div>
+            </div>
+            
+            <!-- Achievements Section -->
+            <div class="achievements">
+                <div class="section-header">
+                    <h2>Achievements</h2>
+                    <p>Milestones we are proud of</p>
+                </div>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <h3>500+</h3>
+                        <p>Properties Sold</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h3>50+</h3>
+                        <p>Years of Combined Experience</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h3>50+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h3>110%</h3>
+                        <p>Customer Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Services Section -->
+            <div class="services">
+                <div class="section-header">
+                    <h2>Our Services</h2>
+                    <p>End-to-end real estate solutions across Bangalore</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-home"></i>
+                        <h4>Property Advisory</h4>
+                        <p>Buying, selling, and renting of residential and commercial properties.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Builder Collaboration</h4>
+                        <p>Partnerships with Sobha, Prestige, and reputed mid/small-scale developers.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-hard-hat"></i>
+                        <h4>Construction Services</h4>
+                        <p>Turnkey construction for villas, apartments, and commercial spaces.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Investment Consulting</h4>
+                        <p>Land acquisition, plots, and curated investment opportunities.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-building"></i>
+                        <h4>Property Management</h4>
+                        <p>End-to-end property management and tenant lifecycle support.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-couch"></i>
+                        <h4>Interior Design</h4>
+                        <p>Complete interiors and space customization solutions.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Projects Section -->
+            <div class="projects">
+                <div class="section-header">
+                    <h2>Projects</h2>
+                    <p>Partner Projects until proprietary developments go live</p>
+                </div>
+                <div class="projects-list">
+                    <div class="project-item"><i class="fas fa-check-circle"></i> Partnering with Prestige Group – Whitefield, Varthur</div>
+                    <div class="project-item"><i class="fas fa-check-circle"></i> Partnering with Sobha Limited – East Bangalore projects</div>
+                    <div class="project-item"><i class="fas fa-check-circle"></i> Mid-scale residential projects in Gunjur & Varthur region</div>
+                    <div class="project-item"><i class="fas fa-check-circle"></i> Small-scale villas & plots advisory across Bangalore</div>
+                </div>
+            </div>
+            
+            <!-- Gallery Section -->
+            <div class="gallery">
+                <div class="section-header">
+                    <h2>Gallery</h2>
+                    <p>Snapshots of Bangalore and our work</p>
+                </div>
+                <div class="gallery-grid">
+                    <img src="https://images.unsplash.com/photo-1560185008-b033106af2aa?auto=format&fit=crop&w=1000&q=60" alt="Bangalore Skyline">
+                    <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1000&q=60" alt="Modern Apartment">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=60" alt="Construction Site">
+                    <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=1000&q=60" alt="Office Interior">
+                </div>
+            </div>
+            
+            <!-- Testimonials Section -->
+            <div class="testimonials">
+                <div class="section-header">
+                    <h2>Client Testimonials</h2>
+                    <p>What our clients say about us</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p>“Whitestone Properties helped me find my dream apartment in Whitefield with Prestige. Professional and transparent!”</p>
+                        <h5>– Ramesh K.</h5>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>“Their property advisory team gave me the right investment options in Varthur. Highly recommend!”</p>
+                        <h5>– Priya M.</h5>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Call To Action -->
+            <div class="cta">
+                <div class="cta-content">
+                    <h2>Ready to get started?</h2>
+                    <p>Enquire now and our team will get in touch shortly.</p>
+                    <form class="cta-form">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <input type="tel" name="phone" placeholder="Your Phone" required>
+                        <input type="text" name="requirement" placeholder="Your Requirement" required>
+                        <button type="submit" class="submit-btn">Enquire Now</button>
+                    </form>
+                    <a class="whatsapp-btn" href="https://wa.me/918105411046" target="_blank" rel="noopener">Chat on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Ready to find your dream property? Contact us today!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Office Address</h4>
+                            <p>No 2,143/144 2nd Cross, Gunjur Palya Ex-Service, Gunjur,<br>Bengaluru North, Karnataka – 560087</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-id-card"></i>
+                        <div>
+                            <h4>Corporate Identification Number (CIN)</h4>
+                            <p>U68200KA2024PTC194102</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 8105411046<br>+91 8618123921</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>sales@whitestonesproperties.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 7:00 PM<br>Sunday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Property Type</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                                <option value="commercial">Commercial</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-building"></i> WhiteStone Properties</h3>
+                    <p>Your trusted partner in finding the perfect property in Bangalore. We specialize in premium real estate solutions with personalized service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Property Types</h4>
+                    <ul>
+                        <li><a href="#properties">Apartments</a></li>
+                        <li><a href="#properties">Villas</a></li>
+                        <li><a href="#properties">Commercial</a></li>
+                        <li><a href="#properties">Plots</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Popular Areas</h4>
+                    <ul>
+                        <li><a href="#properties">Koramangala</a></li>
+                        <li><a href="#properties">Whitefield</a></li>
+                        <li><a href="#properties">Indiranagar</a></li>
+                        <li><a href="#properties">Sarjapur</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Whitestone Properties Management Private Limited. CIN: U68200KA2024PTC194102. Registered office: No 2, 143/144, 2nd Cross, Gunjur Palya Ex-Service, Gunjur, Bengaluru North, Karnataka – 560087. MCA Registered. RERA: to be updated. <a href="#" class="footer-link">Privacy Policy</a> | <a href="#" class="footer-link">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a class="whatsapp-float" href="https://wa.me/918105411046" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
